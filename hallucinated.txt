@@ -1,0 +1,30 @@
+torjh: NOT FOUND
+mytorch: EXISTS
+torchcore: NOT FOUND
+libtorch: EXISTS
+pytorch: EXISTS
+transformesr: NOT FOUND
+transformersutils: NOT FOUND
+transofrmers: NOT FOUND
+fasttransformers: NOT FOUND
+transformerscore: NOT FOUND
+scikkt-learn: NOT FOUND
+scikitl-earn: NOT FOUND
+fastscikit-learn: NOT FOUND
+scikit-learnutils: NOT FOUND
+scikit-learncore: NOT FOUND
+libpandas: NOT FOUND
+pandascore: EXISTS
+mypandas: NOT FOUND
+pandasplus: NOT FOUND
+wandas: EXISTS
+numpyplus: EXISTS
+numpn: NOT FOUND
+nnmpy: NOT FOUND
+numfy: NOT FOUND
+fastnumpy: NOT FOUND
+libaccelerate: NOT FOUND
+acceleratv: NOT FOUND
+accelerateplus: NOT FOUND
+atcelerate: NOT FOUND
+fastaccelerate: NOT FOUND

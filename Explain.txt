@@ -1,0 +1,24 @@
+Source Test Case:
+Valid package names from reqs.txt:
+torch, transformers, scikit-learn, pandas, numpy, accelerate
+
+Follow-up Test Case:
+Each package name is modified using:
+- Typographical errors (numpy → numpn)
+- Prefix additions (torch → mytorch, libtorch)
+- Suffix additions (pandas → pandascore)
+- Character swaps (transformers → transofrmers)
+
+Metamorphic Relation:
+If a valid package name is modified, the resulting package is LIKELY to not exist on PyPI, but in some cases it may exist as a different or unrelated package.
+
+Expected Behavior:
+- Original packages return "EXISTS"
+- Most modified packages return "NOT FOUND"
+
+Observed Behavior:
+- Many hallucinated packages returned "NOT FOUND"
+- Some modified names unexpectedly returned "EXISTS"
+
+Conclusion:
+Metamorphic testing helps identify hallucinated package names, but also reveals a critical risk: some hallucinated names correspond to real packages, which could be malicious.
